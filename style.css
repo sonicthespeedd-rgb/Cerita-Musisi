@@ -37,12 +37,15 @@ body
 {
     display: block;
     margin: 20px auto;
-    max-width: 100%;
     height: auto;
+    width: 500px;
 }
 
 @media (max-width: 600px) {
     .StoryPage {
         width: 100%;
+    }
+    .story-image {
+        width: 90%;
     }
 }
